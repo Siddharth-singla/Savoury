@@ -165,7 +165,7 @@ function TopupTab() {
                 <Search size={16} color={C.textMuted} strokeWidth={2} />
                 <input
                   type="text"
-                  placeholder="Search by Student ID, Name or RFID Tag..."
+                  placeholder="Search by Name or Roll No..."
                   value={search}
                   onChange={e => { setSearch(e.target.value); setShowDropdown(true); if (!e.target.value) { setStudentId(''); } }}
                   onFocus={() => setShowDropdown(true)}

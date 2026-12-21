@@ -1,5 +1,9 @@
 # Savoury — Hostel Mess Management System
 
+[![CI](https://github.com/Siddharth-singla/Savoury/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddharth-singla/Savoury/actions/workflows/ci.yml)
+[![Docs](https://github.com/Siddharth-singla/Savoury/actions/workflows/mkdocs.yml/badge.svg)](https://siddharth-singla.github.io/Savoury/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **UCS503: Software Engineering (Project), 2026-27 ODD — TIET Patiala**
 
 Team:
@@ -13,6 +17,29 @@ backend API with a student mobile app and an admin/staff web console
 for per-meal opt-in/opt-out booking, cutoff-driven locking,
 QR/roster-based attendance, and a wallet ledger with top-ups and
 semester-end cashouts.
+
+Documentation: <https://siddharth-singla.github.io/Savoury/>
+
+## Features
+
+- **Meal booking**: students opt in or out of each meal; bookings lock
+  automatically at a per-meal cutoff time (IST).
+- **Attendance**: staff check students in by QR code or from a roster,
+  with an offline-first check-in queue in the web console.
+- **Wallet**: a ledger of top-ups and meal charges, with check-ins
+  blocked on insufficient balance and semester-end cashouts.
+- **Live headcount**: per-meal dashboards showing expected, actual and
+  served counts for mess staff.
+- **Roles**: Super Admin, Warden, Co-Warden, Caretaker, Mess Staff,
+  Mess Committee and Student, with role-based authorization on every route.
+- **Notices and menus** managed by hostel admins.
+- **Email verification** for new student sign-ups (via Brevo).
+
+## Contributing
+
+Bug reports, feature requests and pull requests are welcome. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for setup and the PR process, and
+[SECURITY.md](SECURITY.md) for reporting vulnerabilities privately.
 
 ## Repository structure
 

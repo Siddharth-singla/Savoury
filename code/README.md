@@ -7,11 +7,8 @@ Source code for Savoury. Each component is a separate npm project.
 | [`backend-api/`](backend-api) | REST API shared by all clients | Express + TypeScript + Prisma (PostgreSQL) |
 | [`web/`](web) | Admin / warden / staff console | Vite + React |
 | [`mobile/`](mobile) | Student app | Expo / React Native |
-| [`expo-starter/`](expo-starter) | Original `create-expo-app` scaffold (not used by the product) | Expo |
 
-The real student client is `mobile/`. `expo-starter/` is the
-scaffold that `create-expo-app` generated at the start of the project;
-it is kept for reference only.
+The student client is `mobile/`.
 
 ## Build and run
 

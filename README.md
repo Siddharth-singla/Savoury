@@ -35,7 +35,6 @@ All source code is under `code/`:
 | `code/backend-api/` | Express + TypeScript + Prisma REST API |
 | `code/web/` | Vite + React admin / warden / staff console |
 | `code/mobile/` | Expo / React Native student app |
-| `code/expo-starter/` | Original `create-expo-app` scaffold (reference only) |
 
 ## Reports
 

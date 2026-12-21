@@ -35,6 +35,22 @@ Documentation: <https://siddharth-singla.github.io/Savoury/>
 - **Notices and menus** managed by hostel admins.
 - **Email verification** for new student sign-ups (via Brevo).
 
+## Screenshots
+
+### Web console (admin, warden and staff)
+
+| Headcount dashboard | User directory |
+|---|---|
+| ![Live per-meal headcount dashboard](assets/screenshots/web-headcount.png) | ![User directory with role management](assets/screenshots/web-users.png) |
+| **Wallet top-ups and cashouts** | **Staff sign-in** |
+| ![Wallet top-up and cashout processing](assets/screenshots/web-wallet.png) | ![Staff and admin sign-in page](assets/screenshots/web-login.png) |
+
+### Student mobile app
+
+| Daily menu | Opt-out calendar | Wallet |
+|---|---|---|
+| <img src="assets/screenshots/mobile-menu.png" alt="Daily menu with date picker" width="220"> | <img src="assets/screenshots/mobile-optout.png" alt="Opt-out calendar with daily cutoff" width="220"> | <img src="assets/screenshots/mobile-wallet.png" alt="Wallet balance and end-of-semester options" width="220"> |
+
 ## Contributing
 
 Bug reports, feature requests and pull requests are welcome. See

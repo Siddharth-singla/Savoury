@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in Savoury does not work as expected
+labels: [bug]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Backend API
+        - Web console
+        - Mobile app
+        - Docs
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Log in as ...
+        2. Open ...
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include error messages, logs or screenshots if you have them.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: User role
+      placeholder: e.g. Student, Warden, Mess Staff
